@@ -13,9 +13,9 @@ const project = new URL('../', import.meta.url);
 const read = p => readFileSync(new URL(p, project), 'utf8');
 const write = (p, s) => writeFileSync(new URL(p, project), s);
 
-// Links. The paper link points to the results repo until the arXiv URL exists.
+// Links.
 const LINKS = {
-  paper: 'https://github.com/afterflowinc/rehearsalbench',
+  paper: 'https://arxiv.org/abs/2611.22480',
   repo: 'https://github.com/afterflowinc/rehearsalbench',
 };
 
